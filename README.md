@@ -157,7 +157,7 @@ The result is sorted by revenue (highest first), then by event ID.
 ---
 
 ## Viva Video
-[EventHive viva video](PASTE_YOUR_VIDEO_LINK_HERE)
+[EventHive viva video](https://drive.google.com/drive/folders/1I1l5w34h3ijz59n7-HMkf7UPwthmLrUt?usp=sharing)
 
 ---
 
